@@ -29,7 +29,6 @@ export default function Navbar() {
           ${open ? 'flex' : 'hidden md:flex'}
         `}
       >
-        
         <li>
           <a
             href="/about"
@@ -38,7 +37,6 @@ export default function Navbar() {
             ABOUT
           </a>
         </li>
-
       </ul>
     </nav>
   );
